@@ -58,6 +58,11 @@
       <td>PyTorch • LoRA • Qwen3.5 • Bootstrap stats</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/TahaSabir0/fault-tolerant-distributed-training"><b>Fault-Tolerant Multi-Site Training</b></a></td>
+      <td>Six medical imaging modalities (MedMNIST) act as hospitals that never share an image and train one CNN together. The coordinator keeps going when sites crash, stall or send corrupted updates: rare DiLoCo-style syncing, update screening with rollback, and checkpointed recovery. Runs as a seeded simulator or on a private GCP VM with mTLS workers.</td>
+      <td>PyTorch • Federated learning • GCP • Terraform</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/TahaSabir0/Automatic-Guitar-Tuning-Stand"><b>Auto-Tuning Guitar Robot</b></a></td>
       <td>Standalone robotic stand that detects pitch with an FFT and tunes each string with motor control.</td>
       <td>C++ • FFT • PID • Embedded</td>
