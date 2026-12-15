@@ -64,12 +64,12 @@
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/Automatic-Guitar-Tuning-Stand"><b>Auto-Tuning Guitar Robot</b></a></td>
-      <td>Standalone robotic stand that detects pitch with an FFT and tunes each string with motor control.</td>
-      <td>C++ • FFT • PID • Embedded</td>
+      <td>Standalone Arduino stand that tunes a guitar by itself (Gettysburg Digital Technology Summer Fellowship 2025, demo video in the repo). A contact microphone and op-amp circuit feed real-time FFT pitch detection: 1024 samples at 4 kHz, Hamming window, per-string frequency gates, quadratic sub-bin interpolation and SNR filtering, so several strings are read from one strum. A stepper-motor strummer plucks the strings and PID-controlled DC gearmotors turn the pegs, with error measured in cents. I traced battery-mode failures to a 2.5% clock drift and corrected for it at runtime.</td>
+      <td>C++ • Arduino • FFT • PID • Embedded</td>
     </tr>
     <tr>
       <td><a href="https://cs.gettysburg.edu/~tneller/archive/cs371/picarx/25sp/1/"><b>AI Line-Tracking Robot</b></a></td>
-      <td>Computer-vision navigation with calibrated motor control.</td>
+      <td>Five-student course project (Spring 2025) that calibrated a SunFounder PiCar-X for camera-based navigation. It covered line-sensor steering calibration, camera pan/tilt/roll calibration with OpenCV chessboard and Hough-line horizon detection, and Lucas–Kanade optical flow for staying on course. I worked on the optical-flow code and the pan/tilt calibration.</td>
       <td>Python • OpenCV • Raspberry Pi</td>
     </tr>
   </tbody>
