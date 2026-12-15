@@ -13,7 +13,7 @@
 
 <p>
   🌐 <a href="https://tahasabir0.github.io">tahasabir0.github.io</a> &nbsp;·&nbsp;
-  📄 <a href="https://tahasabir0.github.io/Taha-Sabir-CV.pdf">CV (PDF)</a> &nbsp;·&nbsp;
+  📄 <a href="https://tahasabir0.github.io/Taha-Sabir-CV.pdf?v=2026-12-15">CV (PDF)</a> &nbsp;·&nbsp;
   📝 <a href="https://arxiv.org/abs/2610.19901">Paper (arXiv)</a>
 </p>
 
