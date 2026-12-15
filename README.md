@@ -49,12 +49,12 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/TahaSabir0/FLARE26-Hexapus"><b>FLARE26-Hexapus</b></a></td>
-      <td>🥇 First place, MICCAI FLARE 2026 Task 3. Official code for <i>Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters</i>: one frozen 4-bit Qwen3.5-9B with question-routed QLoRA adapters for diagnosis, detection, counting, regression and report generation.</td>
+      <td>🥇 First place, MICCAI FLARE 2026 Task 3 (2D track). Official code for <i>Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters</i>: one frozen 4-bit Qwen3.5-9B with question-routed QLoRA adapters for diagnosis, detection, counting, regression and report generation.</td>
       <td>PyTorch • QLoRA • Qwen3.5 • Docker</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/decision-vlm-medical"><b>Decision Readouts for Medical VLMs</b></a></td>
-      <td>Should a VLM write its answer or read out a probability for each option? Seven fine-tuned setups on 10 medical imaging datasets: decision pre-training's zero-shot lead vanishes after fine-tuning, accuracy ties on single-label questions, and the decision readout gains +0.028 micro-F1 on multi-label findings.</td>
+      <td>Should a VLM write its answer or read out a probability for each option? Seven fine-tuned setups on 10 medical imaging datasets: decision pre-training's zero-shot lead vanishes after fine-tuning, and a 4B decision readout matches a 9B generative model on accuracy while giving every option a probability in one pass. Multi-label results favor the readout, pending a matched-recipe control.</td>
       <td>PyTorch • LoRA • Qwen3.5 • Bootstrap stats</td>
     </tr>
     <tr>
