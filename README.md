@@ -53,6 +53,11 @@
       <td>PyTorch • QLoRA • Qwen3.5 • Docker</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/TahaSabir0/decision-vlm-medical"><b>Decision Readouts for Medical VLMs</b></a></td>
+      <td>Should a VLM write its answer or read out a probability for each option? Seven fine-tuned setups on 10 medical imaging datasets: decision pre-training's zero-shot lead vanishes after fine-tuning, accuracy ties on single-label questions, and the decision readout gains +0.028 micro-F1 on multi-label findings.</td>
+      <td>PyTorch • LoRA • Qwen3.5 • Bootstrap stats</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/TahaSabir0/Automatic-Guitar-Tuning-Stand"><b>Auto-Tuning Guitar Robot</b></a></td>
       <td>Standalone robotic stand that detects pitch with an FFT and tunes each string with motor control.</td>
       <td>C++ • FFT • PID • Embedded</td>
