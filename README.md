@@ -13,7 +13,7 @@
 
 <p>
   🌐 <a href="https://tahasabir0.github.io">tahasabir0.github.io</a> &nbsp;·&nbsp;
-  📄 <a href="https://tahasabir0.github.io/Taha-Sabir-CV.pdf?v=2026-12-15">CV (PDF)</a> &nbsp;·&nbsp;
+  📄 <a href="https://tahasabir0.github.io/Taha-Sabir-CV.pdf?v=2026-12-15b">CV (PDF)</a> &nbsp;·&nbsp;
   📝 <a href="https://arxiv.org/abs/2610.19901">Paper (arXiv)</a>
 </p>
 
@@ -59,8 +59,8 @@
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/fault-tolerant-distributed-training"><b>Fault-Tolerant Multi-Site Training</b></a></td>
-      <td>Six medical imaging modalities (MedMNIST) act as hospitals that never share an image and train one CNN together. The coordinator keeps going when sites crash, stall or send corrupted updates: rare DiLoCo-style syncing, update screening with rollback, and checkpointed recovery. Runs as a seeded simulator or on a private GCP VM with mTLS workers.</td>
-      <td>PyTorch • Federated learning • GCP • Terraform</td>
+      <td>Built with Anwar Reghai. Six MedMNIST modalities act as hospitals that never share an image; I built the ML side: DiLoCo syncing, update screening and a failure simulator. Syncing every 10 steps beats syncing every step, screening is essential, and no site beats training alone.</td>
+      <td>PyTorch • DiLoCo • Federated learning • GCP</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/Automatic-Guitar-Tuning-Stand"><b>Auto-Tuning Guitar Robot</b></a></td>
