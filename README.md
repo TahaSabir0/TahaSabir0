@@ -1,7 +1,7 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
+<h1>Hi, I'm Taha Sabir 👋</h1>
 
 <p>
-  I'm <b>Taha Sabir</b>, a Computer Science undergrad (Math minor) at <b>Gettysburg College</b> and a research assistant in the
+  I'm a Computer Science undergrad (Math minor) at <b>Gettysburg College</b> and a research assistant in the
   <b>BioMedIA Lab at MBZUAI</b>, working with Mohammad Yaqub and Tausifa Jan Saleem.
   I work on <b>vision-language models for medical imaging</b>: when does one model trained on very different modalities
   (X-ray, ultrasound, dental scans, microscopy) gain from sharing what it learns, and when is each domain better off specializing?
@@ -49,22 +49,22 @@
   <tbody>
     <tr>
       <td><a href="https://github.com/TahaSabir0/FLARE26-Hexapus"><b>FLARE26-Hexapus</b></a></td>
-      <td>🥇 First place, MICCAI FLARE 2026 Task 3 (2D track). Official code for <i>Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters</i>: one frozen 4-bit Qwen3.5-9B with question-routed QLoRA adapters for diagnosis, detection, counting, regression and report generation.</td>
+      <td>🥇 First place, MICCAI FLARE 2026 Task 3 (2D track), first-author paper. Official code for <i>Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters</i>: one frozen 4-bit Qwen3.5-9B with question-routed QLoRA adapters for diagnosis, detection, counting, regression and report generation.</td>
       <td>PyTorch • QLoRA • Qwen3.5 • Docker</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/decision-vlm-medical"><b>Decision Readouts for Medical VLMs</b></a></td>
-      <td>Should a VLM write its answer or read out a probability for each option? Seven fine-tuned setups on 10 medical imaging datasets: decision pre-training's zero-shot lead vanishes after fine-tuning, and a 4B decision readout matches a 9B generative model on accuracy while giving every option a probability in one pass. Multi-label results favor the readout, pending a matched-recipe control.</td>
+      <td>Should a VLM write its answer or read out a probability for each option? Seven fine-tuned setups on 10 medical imaging datasets, three seeds each. A 4B decision readout matches a 9B generative model on accuracy at less than half the size and scores every option in one forward pass; the head start from decision pre-training is a zero-shot effect that fine-tuning closes.</td>
       <td>PyTorch • LoRA • Qwen3.5 • Bootstrap stats</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/fault-tolerant-distributed-training"><b>Fault-Tolerant Multi-Site Training</b></a></td>
-      <td>Built with Anwar Reghai. Six MedMNIST modalities act as hospitals that never share an image; I built the ML side: DiLoCo syncing, update screening and a failure simulator. Syncing every 10 steps beats syncing every step, screening is essential, and no site beats training alone.</td>
+      <td>Built with Anwar Reghai. Six MedMNIST modalities act as hospitals that never share an image; I built the ML side: DiLoCo syncing, update screening and a failure simulator. Syncing every 10 steps beats syncing every step (77.3% vs 74.5%), and update screening holds accuracy at the clean level when sites send corrupted updates (73.8% vs 21.6% without it).</td>
       <td>PyTorch • DiLoCo • Federated learning • GCP</td>
     </tr>
     <tr>
       <td><a href="https://github.com/TahaSabir0/Automatic-Guitar-Tuning-Stand"><b>Auto-Tuning Guitar Robot</b></a></td>
-      <td>Standalone Arduino stand that tunes a guitar by itself (Gettysburg Digital Technology Summer Fellowship 2025, demo video in the repo). A contact microphone and op-amp circuit feed real-time FFT pitch detection: 1024 samples at 4 kHz, Hamming window, per-string frequency gates, quadratic sub-bin interpolation and SNR filtering, so several strings are read from one strum. A stepper-motor strummer plucks the strings and PID-controlled DC gearmotors turn the pegs, with error measured in cents. I traced battery-mode failures to a 2.5% clock drift and corrected for it at runtime.</td>
+      <td>Standalone Arduino stand that tunes a guitar by itself (Gettysburg Digital Technology Summer Fellowship 2025, demo video in the repo). Real-time FFT pitch detection reads several strings from one strum, and PID-controlled motors turn the pegs; I traced battery-mode failures to a 2.5% clock drift and corrected for it at runtime.</td>
       <td>C++ • Arduino • FFT • PID • Embedded</td>
     </tr>
     <tr>
